@@ -1,0 +1,6 @@
+data_orig/*.csv
+data_clean/*.csv
+_data_orig/*.csv
+_data_clean/*.csv
+_data_orig/*
+_data_clean/*
